@@ -2,27 +2,6 @@
   "entries": [
     {
       "date": "2026-10-05",
-      "slot": "morning",
-      "question_id": "v2_life_17",
-      "category": "라이프스타일",
-      "comment_type": "프로필유도:4",
-      "cta_index": "4",
-      "card_image": null,
-      "image_url": null,
-      "parts_count": 3,
-      "published": true,
-      "permalink": "https://www.threads.com/@ssuldaeri/post/DeFw6SNAcOc",
-      "post_ids": [
-        "18128837407665646",
-        "17976702180129438",
-        "17984644899107189",
-        "18152686567528347"
-      ],
-      "instagram_published": false,
-      "instagram_skipped_reason": "Instagram 운영 중단 (ENABLE_INSTAGRAM 미설정)"
-    },
-    {
-      "date": "2026-10-05",
       "slot": "evening",
       "question_id": "v2_love_27",
       "category": "연애",
@@ -1825,6 +1804,25 @@
       "permalink": "https://www.threads.com/@ssuldaeri/post/DgpN9ZPE4MT",
       "post_ids": [
         "18105209840446476"
+      ],
+      "instagram_published": false,
+      "instagram_skipped_reason": "Instagram 운영 중단 (ENABLE_INSTAGRAM 미설정)"
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "evening",
+      "question_id": "rt_20261208",
+      "category": "직장생활",
+      "comment_type": "무댓글",
+      "cta_index": null,
+      "hashtags": "#직장생활",
+      "card_image": null,
+      "image_url": null,
+      "parts_count": 1,
+      "published": true,
+      "permalink": "https://www.threads.com/@ssuldaeri/post/Dgryv95k-Qa",
+      "post_ids": [
+        "18109813793322558"
       ],
       "instagram_published": false,
       "instagram_skipped_reason": "Instagram 운영 중단 (ENABLE_INSTAGRAM 미설정)"
