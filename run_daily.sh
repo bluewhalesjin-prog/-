@@ -47,7 +47,7 @@ fi
 if python3 scripts/apply_pending.py; then
   if ! git diff --quiet -- scripts/question_bank_v2.py; then
     git add scripts/question_bank_v2.py
-    git commit -m "feat: 주간 신규 썰 자동 반영 $(date +%F)" --quiet
+    git commit -m "chore: 일일 썰 반영 $(date +%F)" --quiet
     git push --quiet || notify "뱅크 반영 push 실패 - 다음 실행에서 재시도됨"
     notify "주간 신규 썰을 뱅크에 반영했습니다"
   fi
