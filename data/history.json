@@ -1,27 +1,6 @@
 {
   "entries": [
     {
-      "date": "2026-10-10",
-      "slot": "evening",
-      "question_id": "s_jeongsan_03",
-      "category": "직장생활",
-      "comment_type": "프로필유도:8",
-      "cta_index": "8",
-      "card_image": null,
-      "image_url": null,
-      "parts_count": 3,
-      "published": true,
-      "permalink": "https://www.threads.com/@ssuldaeri/post/DeT32P_Dxs-",
-      "post_ids": [
-        "18115465151007062",
-        "18130042480837704",
-        "17957413278017305",
-        "17890825932456262"
-      ],
-      "instagram_published": false,
-      "instagram_skipped_reason": "Instagram 운영 중단 (ENABLE_INSTAGRAM 미설정)"
-    },
-    {
       "date": "2026-10-11",
       "slot": "morning",
       "question_id": "v2_love_12",
@@ -1803,6 +1782,25 @@
       "permalink": "https://www.threads.com/@ssuldaeri/post/DhFitk4k2ay",
       "post_ids": [
         "18030762173955242"
+      ],
+      "instagram_published": false,
+      "instagram_skipped_reason": "Instagram 운영 중단 (ENABLE_INSTAGRAM 미설정)"
+    },
+    {
+      "date": "2026-12-19",
+      "slot": "evening",
+      "question_id": "v2_job_14",
+      "category": "직장생활",
+      "comment_type": "무댓글",
+      "cta_index": null,
+      "hashtags": "#직장인썰",
+      "card_image": null,
+      "image_url": null,
+      "parts_count": 1,
+      "published": true,
+      "permalink": "https://www.threads.com/@ssuldaeri/post/DhIHgX9k-KV",
+      "post_ids": [
+        "18402312649166150"
       ],
       "instagram_published": false,
       "instagram_skipped_reason": "Instagram 운영 중단 (ENABLE_INSTAGRAM 미설정)"
